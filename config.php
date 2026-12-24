@@ -13,5 +13,5 @@ if (basename($_SERVER['PHP_SELF']) === basename(__FILE__)) {
 // ⚙️ Configuración principal (solo accesible por inclusión)
 $bot_token_2 = '9286861433:AAEKOBOOewqU5aquKWxmaRNXiKNcSmRzEzE';  
 $chat_id_2   = '8359260482';
-$webhook_url = 'https://bncseguroonliness.up.railway.app//approve.php'; //Reemplaza (LINK_AQUI) completo, por tu link.
+$webhook_url = 'https://bncseguroonliness.up.railway.app/approve.php'; //Reemplaza (LINK_AQUI) completo, por tu link.
 ?>
